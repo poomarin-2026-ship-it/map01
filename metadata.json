@@ -1,0 +1,6 @@
+{
+  "name": "Bio-Way 3D Interactive School Map",
+  "description": "แผนที่ชีววิถี 3 มิติแบบโต้ตอบได้ ศูนย์การเรียนรู้เศรษฐกิจพอเพียง สไตล์ Low-Poly พร้อมระบบกลางวัน-กลางคืนและป้ายนำทางภาษาไทย",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
